@@ -6,13 +6,13 @@ En tant qu'utilisateur, je souhaite avoir un lien vers les différentes pages du
 En tant qu'utilisateur, je souhaite avoir accès à une galerie photo afin de visualiser les différentes œuvres effectuées par l'artiste. Le but du site étant d'avoir accès à différentes informations à propos de l'artiste, cette galerie montrerait l'ensemble des œuvres sous forme de damier. Cette galerie ne serait qu'une simple exposition des œuvres, mais en cliquant sur celles-ci, une explication détaillée s'afficherait (c.f. User Story n°9).
 
 ## User Story n°3 : Liste des événements
-En tant qu'utilisateur, je souhaite avoir accès aux différents événements proposés par l'artiste afin de pouvoir y participer.
+En tant qu'utilisateur, je souhaite avoir accès aux différents événements proposés par l'artiste. En effet, le but premier du site étant d'avoir accès à différentes informations concernant l'artiste, le fait de savoir à quels événements celle-ci participe est un point primordial pour les utilisateurs. En effet, c'est un moyen simple et efficace pour rencontrer l'artiste dans son milieu professionnel tout en pouvant discuter avec celle-ci et observer ses œuvres autrement que par un biais numérique sur ce site internet. Cette liste d'événements, je la souhaite sous forme d'un événement par ligne, accompagné d'une photo descriptive de celui-ci afin d'avoir un aperçu rapide de ce à quoi ça ressemble. Je souhaite également avoir des informations supplémentaires sur un événement lorsque je clique sur la ligne correspondante (c.f. User Story n° ???)
 ## User Story n°4 : Biographie de l'artiste
 En tant qu'utilisateur, je souhaite avoir accès à une page contenant la biographie de l'artiste afin d'en savoir plus sur celui-ci.
 ## User Story n°5 : Modification de la galerie
 En tant qu'administrateur, je veux pouvoir ajouter/supprimer des photos de ma galerie afin de la tenir à jour.
-## User Story n°6 : Modification d'évènements
-En tant qu'administrateur, je souhaite pouvoir ajouter des évènements à mon site afin de le garder à jour.
+## User Story n°6 : Modification d’événements
+En tant qu'administrateur, je souhaite pouvoir ajouter des événements à mon site afin de le garder à jour.
 ## User Story n°7 : Modification de la biographie
 En tant qu’administrateur, je souhaite pouvoir modifier le texte/les photos de ma biographie afin de la garder à jour.
 ## User Story n°8 : Modifications des images d'accueil
@@ -29,8 +29,8 @@ En tant qu'utilisateur, je souhaite pouvoir envoyer des mails afin de rentrer en
 En tant qu’utilisateur, je souhaite avoir quelques photos accompagnant la biographie afin de lui donner un côté plus esthétique et de me donner des exemples.
 ## User Story n°14 : Tri des photos
 En tant qu'utilisateur, je souhaite pouvoir trier les photos des différentes œuvres afin de pouvoir mieux m'y retrouver.
-## User Story n°15 : Tri des évènements
-En tant qu'utilisateur, je souhaite que les évènements soient triés du plus ancien au plus nouveau afin d'être d'actualité.
+## User Story n°15 : Tri des événements
+En tant qu'utilisateur, je souhaite que les événements soient triés du plus ancien au plus nouveau afin d'être d'actualité.
 ## User Story n°16 : Création d'un compte utilisateur
 En tant qu'utilisateur, je souhaite pouvoir créer un compte afin de pouvoir recevoir des notification ou/et pouvoir commenter / liker les différentes œuvres.
 ## User Story n°17 : Système de notifications 
