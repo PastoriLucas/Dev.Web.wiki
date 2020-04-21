@@ -44,12 +44,12 @@ En tant qu'utilisateur, je souhaite pouvoir créer un compte afin de pouvoir rec
 Cette fonctionnalité permet de passer du statut de "visiteur" à "utilisateur" sur le site.
 Fonctionnement : 
 1. En tant que visiteur j'accède a la page d'enregistrement depuis la page d’accueil.
-![bouton compte](https://ephec-my.sharepoint.com/:i:/g/personal/he201669_students_ephec_be/Eb5anW-X_gdNmUOiHoa6r1UBA5GMZGkCKimwvnUxP6OuCQ?e=RKaReF)
+![bouton compte](https://ibb.co/xfmKwVx)
 2. Je clique ensuite sur le bouton "inscription".
-![bouton enregistrement](https://ephec-my.sharepoint.com/:i:/g/personal/he201669_students_ephec_be/EWpODMQO_xpNu2xRw1cr_CEBzrrEOZWXe3i5zrQEpO40AQ?e=8hGesQ)
+![bouton inscription](https://ibb.co/n3wYmqp)
 3. Sur cette page je complète Le formulaire permettant de m'enregistrer.
 4. Une fois le formulaire complété, j'appuie sur le bouton "valider", en cas de problème je change les champs posant problème pour que cela fonctionne.
-![Valider](https://ephec-my.sharepoint.com/:i:/g/personal/he201669_students_ephec_be/EcmgDKFstblAqgH07BBjoegBCEAMi5JKtGtw0mHb3Sl3xQ?e=8liomD)
+![bouton valider](https://ibb.co/6yGXZLx)
 ## User Story n°17 : Système de notifications 
 En tant qu'utilisateur, je souhaite pouvoir recevoir des notifications afin de rester au courant des actualités sur le site.
 ## User Story n°18 : Système de commentaires / avis
