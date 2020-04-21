@@ -1,3 +1,9 @@
+# Différents types d'utilisateurs :  
+Visiteur : Personne visitant le site sans y être inscrit.
+Utilisateur : Personne étant inscrit sur le site et ayant accès a plus de fonctionnalités qu'un visiteur.
+Administrateur : Personne pouvant gérer/modifier certaines choses sur le site (ajout de peinture/event).
+
+
 # User Stories
 ## User Story n°1 : Lien vers les différentes pages 
 En tant qu'utilisateur, je souhaite avoir un lien vers les différentes pages du site afin de pouvoir y naviguer aisément. Le but du site internet étant d'avoir des informations claires et précises sur l'artiste peintre, je souhaite avoir un accès direct au différents volets de l'artiste pour cibler ma recherche efficacement. Des onglets majeurs tel que 'Galerie', 'Biographie', 'Événement' et 'Contact' seraient effectivement des séparations efficaces pour la recherche d'informations sur le site internet.
