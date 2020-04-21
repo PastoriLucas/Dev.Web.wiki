@@ -44,12 +44,12 @@ En tant qu'utilisateur, je souhaite pouvoir créer un compte afin de pouvoir rec
 Cette fonctionnalité permet de passer du statut de "visiteur" à "utilisateur" sur le site.
 Fonctionnement : 
 1. En tant que visiteur j'accède a la page d'enregistrement depuis la page d’accueil.
-![bouton compte](https://ibb.co/xfmKwVx)
+![compte enregistrement](https://user-images.githubusercontent.com/56077969/79896312-7ffb4580-8408-11ea-8eed-4cc5e7bb05a2.png)
 2. Je clique ensuite sur le bouton "inscription".
-![bouton inscription](https://ibb.co/n3wYmqp)
+![inscription](https://user-images.githubusercontent.com/56077969/79896415-a15c3180-8408-11ea-80c1-c21bf9df0e15.png)
 3. Sur cette page je complète Le formulaire permettant de m'enregistrer.
 4. Une fois le formulaire complété, j'appuie sur le bouton "valider", en cas de problème je change les champs posant problème pour que cela fonctionne.
-![bouton valider](https://ibb.co/6yGXZLx)
+![valider](https://user-images.githubusercontent.com/56077969/79896465-b5079800-8408-11ea-90a7-b257352513de.png)
 ## User Story n°17 : Système de notifications 
 En tant qu'utilisateur, je souhaite pouvoir recevoir des notifications afin de rester au courant des actualités sur le site.
 ## User Story n°18 : Système de commentaires / avis
