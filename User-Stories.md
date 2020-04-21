@@ -41,6 +41,11 @@ En tant qu'utilisateur, je souhaite pouvoir trier les photos des différentes œ
 En tant qu'utilisateur, je souhaite que les événements soient triés du plus ancien au plus nouveau afin d'être d'actualité.
 ## User Story n°16 : Création d'un compte utilisateur
 En tant qu'utilisateur, je souhaite pouvoir créer un compte afin de pouvoir recevoir des notification ou/et pouvoir commenter / liker les différentes œuvres.
+Cette fonctionnalité permet de passer du statut de "visiteur" à "utilisateur" sur le site.
+Fonctionnement : 
+1. En tant que visiteur j'accède a la page d'enregistrement depuis la page d’accueil.
+2. Sur cette page je complète Le formulaire permettant de m'enregistrer.
+3. Une fois le formulaire complété, je l'envois, en cas de problème je change les champs posant problème pour que cela fonctionne.
 ## User Story n°17 : Système de notifications 
 En tant qu'utilisateur, je souhaite pouvoir recevoir des notifications afin de rester au courant des actualités sur le site.
 ## User Story n°18 : Système de commentaires / avis
