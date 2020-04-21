@@ -1,6 +1,8 @@
 # Différents types d'utilisateurs :  
 Visiteur : Personne visitant le site sans y être inscrit.
+
 Utilisateur : Personne étant inscrit sur le site et ayant accès a plus de fonctionnalités qu'un visiteur.
+
 Administrateur : Personne pouvant gérer/modifier certaines choses sur le site (ajout de peinture/event).
 
 
