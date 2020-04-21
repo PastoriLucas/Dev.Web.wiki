@@ -9,6 +9,8 @@ Administrateur : Personne pouvant gérer/modifier certaines choses sur le site (
 # User Stories
 ## User Story n°1 : Lien vers les différentes pages 
 En tant qu'utilisateur, je souhaite avoir un lien vers les différentes pages du site afin de pouvoir y naviguer aisément. Le but du site internet étant d'avoir des informations claires et précises sur l'artiste peintre, je souhaite avoir un accès direct au différents volets de l'artiste pour cibler ma recherche efficacement. Des onglets majeurs tel que 'Galerie', 'Biographie', 'Événement' et 'Contact' seraient effectivement des séparations efficaces pour la recherche d'informations sur le site internet.
+Pour faciliter le déplacement a travers le site, les différents onglets se trouveront constamment en haut de page.
+![barre de navigation](https://user-images.githubusercontent.com/56077969/79898396-8212d380-840b-11ea-98cb-ebf4120ce8eb.png)
 
 ## User Story n°2 : Affichage de la galerie photo
 En tant qu'utilisateur, je souhaite avoir accès à une galerie photo afin de visualiser les différentes œuvres effectuées par l'artiste. Le but du site étant d'avoir accès à différentes informations à propos de l'artiste, cette galerie montrerait l'ensemble des œuvres sous forme de damier. Cette galerie ne serait qu'une simple exposition des œuvres, mais en cliquant sur celles-ci, une explication détaillée s'afficherait (c.f. User Story n°9).
