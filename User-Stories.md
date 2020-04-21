@@ -44,7 +44,6 @@ En tant qu'utilisateur, je souhaite pouvoir créer un compte afin de pouvoir rec
 Cette fonctionnalité permet de passer du statut de "visiteur" à "utilisateur" sur le site.
 Fonctionnement : 
 1. En tant que visiteur j'accède a la page d'enregistrement depuis la page d’accueil.
-![](https://ephec-my.sharepoint.com/personal/he201669_students_ephec_be/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhe201669%5Fstudents%5Fephec%5Fbe%2FDocuments%2Fimage%20github%2Fcompte%20enregistrement%2Epng&parent=%2Fpersonal%2Fhe201669%5Fstudents%5Fephec%5Fbe%2FDocuments%2Fimage%20github)
 2. Je clique ensuite sur le bouton "inscription".
 3. Sur cette page je complète Le formulaire permettant de m'enregistrer.
 4. Une fois le formulaire complété, j'appuie sur le bouton "valider", en cas de problème je change les champs posant problème pour que cela fonctionne.
