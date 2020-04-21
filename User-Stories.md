@@ -45,9 +45,17 @@ Cette fonctionnalité permet de passer du statut de "visiteur" à "utilisateur" 
 Fonctionnement : 
 1. En tant que visiteur j'accède a la page d'enregistrement depuis la page d’accueil.
 ![compte enregistrement](https://user-images.githubusercontent.com/56077969/79896312-7ffb4580-8408-11ea-8eed-4cc5e7bb05a2.png)
+
 2. Je clique ensuite sur le bouton "inscription".
 ![inscription](https://user-images.githubusercontent.com/56077969/79896415-a15c3180-8408-11ea-80c1-c21bf9df0e15.png)
-3. Sur cette page je complète Le formulaire permettant de m'enregistrer.
+
+3. Sur cette page je complète Le formulaire permettant de m'enregistrer en respectant quelques règles : 
+* Nom / Prénom : seulement minuscules et majuscules.
+* E-mail : e-mail existant. 
+* Mot de Passe : au moins 1 minuscules / 1 majuscule et 1 chiffre (le mot de passe est caché mais il est possible de le voir).
+* Confirmation du mot de passe : remettre la même chose que le 1er mot de passe.
+* Notifications : cocher au choix.
+
 4. Une fois le formulaire complété, j'appuie sur le bouton "valider", en cas de problème je change les champs posant problème pour que cela fonctionne.
 ![valider](https://user-images.githubusercontent.com/56077969/79896465-b5079800-8408-11ea-90a7-b257352513de.png)
 ## User Story n°17 : Système de notifications 
