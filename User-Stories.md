@@ -10,7 +10,16 @@ Client : Personne pour qui le site est créé. Le client est également administ
 
 # User Stories
 ## User Story n°1 : Lien vers les différentes pages 
-En tant qu'utilisateur, je souhaite avoir un lien vers les différentes pages du site afin de pouvoir y naviguer aisément. Le but du site internet étant d'avoir des informations claires et précises sur l'artiste peintre, je souhaite avoir un accès direct au différents volets de l'artiste pour cibler ma recherche efficacement. Des onglets majeurs tel que 'Galerie', 'Biographie', 'Événement' et 'Contact' seraient effectivement des séparations efficaces pour la recherche d'informations sur le site internet.
+En tant que client je souhaite séparer mon site web en plusieurs pages distinctes pour structurer celui-ci. Chacune des pages doivent être accessible a tout moment et doivent être clairement visibles.
+
+En tant qu'utilisateur, je souhaite avoir un lien vers les différentes pages du site afin de pouvoir y naviguer aisément. Le but du site internet étant d'avoir des informations claires et précises sur l'artiste peintre, je souhaite avoir un accès direct au différents volets de l'artiste pour cibler ma recherche efficacement.
+Organisation des pages : 
+ - accueil : page d'accueil du site web
+ - Galerie : liste de photos des œuvres de l'artiste
+ - Biographie : information sur l'artiste
+ - Evénement : liste des événements auxquels l'artiste participe
+ - Contact : formulaire permettant d'envoyer des mails à l'artiste
+
 Pour faciliter le déplacement a travers le site, les différents onglets se trouveront constamment en haut de page.
 ![barre de navigation](https://user-images.githubusercontent.com/56077969/79898396-8212d380-840b-11ea-98cb-ebf4120ce8eb.png)
 
