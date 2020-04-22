@@ -31,18 +31,18 @@ En tant qu’administrateur, je souhaite pouvoir modifier le texte/les photos de
 En tant qu’administrateur, je souhaite pouvoir modifier les images de ma page d'accueil afin de la garder à jour.
 ## User Story n°9 : Description des photos
 En tant qu'utilisateur, je souhaite pouvoir cliquer sur une photo afin de pouvoir connaitre plus de détail sur l'œuvre la concernant telle que sa date de publication / son nom /son nombre de like ou encore certains commentaires mit sur celle-ci.
-## User Story n°10 : Photos défilantes 
+## User Story n°10 : Description des événements
+En tant qu'utilisateur, je souhaite pouvoir cliquer sur un événement afin d'avoir plus de détail sur celui-ci, comme le lieux, les autres participants,...
+## User Story n°11 : Photos défilantes 
 En tant qu'utilisateur, je souhaite avoir un aperçu des œuvres de l'artiste sur la page d'accueil afin de me faire un premier avis.
-## User Story n°11 : Présence du logo / nom
+## User Story n°12 : Présence du logo / nom
 En tant que client, je souhaite avoir mon nom d'artiste ainsi que mon logo affiché sur chaque page afin de pouvoir faire un rappel à ma marque.
-## User Story n°12 : Système de mail
+## User Story n°13 : Système de mail
 En tant qu'utilisateur, je souhaite pouvoir envoyer des mails afin de rentrer en contact avec l'artiste pour diverses raisons.
-## User Story n°13 : Photos biographie
+## User Story n°14 : Photos biographie
 En tant qu’utilisateur, je souhaite avoir quelques photos accompagnant la biographie afin de lui donner un côté plus esthétique et de me donner des exemples.
-## User Story n°14 : Tri des photos
+## User Story n°15 : Tri des photos
 En tant qu'utilisateur, je souhaite pouvoir trier les photos des différentes œuvres afin de pouvoir mieux m'y retrouver.
-## User Story n°15 : Tri des événements
-En tant qu'utilisateur, je souhaite que les événements soient triés du plus ancien au plus nouveau afin d'être d'actualité.
 ## User Story n°16 : Création d'un compte utilisateur
 En tant qu'utilisateur, je souhaite pouvoir créer un compte afin de pouvoir recevoir des notification ou/et pouvoir commenter / liker les différentes œuvres.
 Cette fonctionnalité permet de passer du statut de "visiteur" à "utilisateur" sur le site.
