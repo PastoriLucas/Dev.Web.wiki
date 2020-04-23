@@ -41,7 +41,10 @@ En tant qu’administrateur, je souhaite pouvoir modifier le texte/les photos de
 ## User Story n°8 : Modifications des images d'accueil
 En tant qu’administrateur, je souhaite pouvoir modifier les images de ma page d'accueil afin de la garder à jour.
 ## User Story n°9 : Description des photos
-En tant qu'utilisateur, je souhaite pouvoir cliquer sur une photo afin de pouvoir connaitre plus de détail sur l'œuvre la concernant telle que sa date de publication / son nom /son nombre de like ou encore certains commentaires mit sur celle-ci.
+En tant qu'utilisateur, je souhaite pouvoir cliquer sur une photo afin de pouvoir connaitre plus de détail sur l'œuvre la concernant telle que : 
+* Sa description.
+* Son nombre de like.
+* Certains commentaires.
 ## User Story n°10 : Description des événements
 En tant qu'utilisateur, je souhaite pouvoir cliquer sur un événement afin d'avoir plus de détail sur celui-ci, comme le lieu ou les autres participants.
 ## User Story n°11 : Photos défilantes 
