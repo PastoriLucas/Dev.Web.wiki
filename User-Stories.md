@@ -78,6 +78,12 @@ Fonctionnement :
 
 4. Une fois le formulaire complété, j'appuie sur le bouton "valider", en cas de problème je change les champs posant problème pour que cela fonctionne.
 ![valider](https://user-images.githubusercontent.com/56077969/79896465-b5079800-8408-11ea-90a7-b257352513de.png)
+Critères de validation : 
+ - Le visiteur parvient a rejoindre la page d'inscription
+ - l'utilisateur parvient a se connecter avec son compte
+
+ - Une adresse mail ne peut être utilisée une seule fois
+ - Le mot de passe de l'utilisateur corresponds aux critères cités ci dessus
 ## User Story n°17 : Système de notifications 
 En tant qu'utilisateur, je souhaite pouvoir recevoir des notifications afin de rester au courant des actualités sur le site.
 ## User Story n°18 : Système de commentaires / avis
