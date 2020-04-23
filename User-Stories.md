@@ -22,10 +22,10 @@ Organisation des pages :
 
 Pour faciliter le déplacement a travers le site, les différents onglets se trouveront constamment en haut de page.
 ![barre de navigation](https://user-images.githubusercontent.com/56077969/79898396-8212d380-840b-11ea-98cb-ebf4120ce8eb.png)
-![galerie](https://user-images.githubusercontent.com/56077969/80071512-0c128780-8545-11ea-8bd4-807c053a941e.PNG)
+
 ## User Story n°2 : Affichage de la galerie photo
 En tant qu'utilisateur, je souhaite avoir accès à une galerie photo afin de visualiser les différentes œuvres effectuées par l'artiste. 
-
+![galerie](https://user-images.githubusercontent.com/56077969/80071512-0c128780-8545-11ea-8bd4-807c053a941e.PNG)
 Le but du site étant d'avoir accès à différentes informations à propos de l'artiste, cette galerie montrerait l'ensemble des œuvres sous forme de damier. Cette galerie ne serait qu'une simple exposition des œuvres, mais en cliquant sur celles-ci, une explication détaillée s'afficherait (c.f. User Story n°9).
 
 ## User Story n°3 : Liste des événements
