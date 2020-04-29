@@ -12,4 +12,9 @@ Cette maquette a été réalisée avec le client afin d'avoir un aperçu du rend
 Ci-dessous, une capture d'écran du site actuel montrant le résultat final, assez similaire à la maquette réalisée au début.
 ![Maquette](https://user-images.githubusercontent.com/56078106/80615823-75603200-8a40-11ea-9e6e-e061934ef828.png)
 
+## Backlog
+![Backlog](https://user-images.githubusercontent.com/56078106/80616194-e273c780-8a40-11ea-91f0-8963762cc767.JPG)
+
+## User Stories
+Toutes les User Stories présentes dans le backlog ci-dessus se trouvent dans l'onglet User Stories de ce wiki.
 [Projet-Web-analyse.docx](https://github.com/PastoriLucas/Dev.Web/files/4229807/Projet-Web-analyse.docx)
