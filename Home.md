@@ -23,9 +23,12 @@ Encore une fois, nous avons choisi PostgreSQL car nous avions déjà de l'expér
 
 ### Gestionnaire de sources
 Github a été le gestionnaire de sources que nous avons utilisé lors de ce projet. En effet, cette plateforme nous a été grandement pratique pour travailler en équipe afin de partager notre avancement avec les autres membres du groupe ainsi que d'avancer de manière efficace durant toute la réalisation de ce projet grâce aux différents outils proposés. 
+* https://github.com/PastoriLucas/Dev.Web
 
 ### Gestionnaire de tâches
 En tant que gestionnaire de tâches, nous avons utilisé Trello pour la simple et bonne raison que cet outil est simple d'utilisation, très structuré et enfin très accessible. Trello a été un atout bénéfique dans la réalisation de ce projet, de par sa capacité à organiser de manière structurée l'ensemble des tâches d'un projet. Régulièrement, tous les membres de l'équipe se retrouvaient face au tableau de Trello pour faire le point et évaluer notre avancement.
+* https://trello.com/b/r70RvmKq/sitewebnathmathlu
 
 ### Gestionnaire de suivi de temps de travail
 Nous avons utilisé Clockify comme gestionnaire de suivi de temps de travail dans le but et de jauger nos capacités d'avancement dans le projet, d'évaluer le temps qu'allaient prendre tous les différents points déclinés du projet ainsi que d'approximer le temps que nous prenons à apprendre de nouveaux langages de programmation.
+* https://clockify.me/projects/5e3a9380caa2c06dc35ae886/edit
