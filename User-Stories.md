@@ -34,6 +34,9 @@ Cette user story serait fini lorsque les photos s'afficheront de manière corres
 
 ## User Story n°3 : Liste des événements
 En tant qu'utilisateur, je souhaite avoir accès aux différents événements proposés par l'artiste. En effet, le but premier du site étant d'avoir accès à différentes informations concernant l'artiste, le fait de savoir à quels événements celle-ci participe est un point primordial pour les utilisateurs. En effet, c'est un moyen simple et efficace pour rencontrer l'artiste dans son milieu professionnel tout en pouvant discuter avec celle-ci et observer ses œuvres autrement que par un biais numérique sur ce site internet. Cette liste d'événements, je la souhaite sous forme d'un événement par ligne, accompagné d'une photo descriptive de celui-ci afin d'avoir un aperçu rapide de ce à quoi ça ressemble. Je souhaite également avoir des informations supplémentaires sur un événement lorsque je clique sur la ligne correspondante (c.f. User Story n° 10)
+
+Cette user story serait finie lorsque les utilisateurs auront accès a la liste des événements de la manière demandée par le client.
+ 
 ## User Story n°4 : Biographie de l'artiste
 En tant qu'utilisateur, je souhaite avoir accès à une page contenant la biographie de l'artiste afin d'en savoir plus sur celui-ci. En effet, le but du site étant de découvrir les œuvres de l'artiste ainsi que l'artiste en elle-même, une page développant les points important de sa vie se doit de se trouver sur le site internet de l'artiste. Cette biographie peut même permettre de mieux comprendre certaines œuvres, tirées de l'expérience et de la vie de l'artiste.
 ## User Story n°5 : Modification de la galerie
