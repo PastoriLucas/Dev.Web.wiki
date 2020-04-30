@@ -16,8 +16,8 @@ Le choix d'Angular a été assez intuitif. Tout d'abord, nous avons eu des ateli
 ### <img src="https://user-images.githubusercontent.com/56078106/80692210-915fe400-8ad1-11ea-9058-87c62d0d13ad.png" alt="logoNode" width="20"/> Node.js
 Suite à notre décision de partir sur Angular (Javascript), il est logique de choisir également un backend fonctionnant sur base de Javascript. Nous nous sommes donc penchés sur Node.js avec son framework Express pour réaliser toute la partie de notre projet liée au serveur.
 
-### Technologie liée à la base de données
-Encore une fois, nous avons choisi PostgreSQL car nous avions déjà de l'expérience avec cette technologie. En effet, nous avions déjà eu affaire à une base de données lors de notre projet en Java au premier quadrimestre, et à ce moment là nous avions choisi PostgreSQL, ce qui nous a poussé a reprendre celui-ci dans le cadre de ce projet.
+### <img src="https://user-images.githubusercontent.com/56078106/80692469-e6035f00-8ad1-11ea-9507-87a7a95c0ba4.png" alt="logoAngular" width="20"/> PostgreSQL
+Encore une fois, nous avons choisi PostgreSQL en tant que technologie liée à la base de données car nous avions déjà de l'expérience avec cette technologie. En effet, nous avions déjà eu affaire à une base de données lors de notre projet en Java au premier quadrimestre, et à ce moment là nous avions choisi PostgreSQL, ce qui nous a poussé a reprendre celui-ci dans le cadre de ce projet.
 
 ## 4. Outils utilisés
 
