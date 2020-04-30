@@ -10,7 +10,7 @@ Dans le cadre du cours de développement informatique orienté web, nous avons a
 
 ## 3. Choix des langages de programmation
 
-### <img src="https://user-images.githubusercontent.com/56078106/80687810-24495000-8acb-11ea-8ceb-03079cb208ab.png" alt="logoAngular" width="30"/> Angular 
+### Angular <img src="https://user-images.githubusercontent.com/56078106/80688292-dbde6200-8acb-11ea-9c5b-e30e4816ab6f.jpg" alt="logoAngular" width="40"/> 
 Le choix d'Angular a été assez intuitif. Tout d'abord, nous avons eu des ateliers organisés lors des cours de développement informatique dans le but de découvrir les différents langages que nous serions susceptibles de choisir dans la cadre de ce projet. Entre PHP, Python, React etc., nous ne savions vraiment pas choisir. Nous sommes donc partis du principe que ça fait un an et demi que nous avons des cours de Javascript, et que nous aurions donc une certaine aisance pour découvrir des frameworks de Javascript. Ensuite, nous avions toujours un dilemme entre Angular, React et Vue. Pour cela, nous nous sommes pas mal renseignés sur internet, et Angular nous a semblé le plus adapté à notre projet, ainsi qu'assez clair et structuré, ce que nous recherchions également. 
 
 ### Node.js
